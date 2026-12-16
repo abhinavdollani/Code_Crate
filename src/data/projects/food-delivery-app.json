@@ -1,0 +1,30 @@
+{
+  "id": "SP-107",
+  "title": "Food Delivery Mobile App",
+  "shortDescription": "A Flutter app with restaurant listing, live cart, order status tracking and push notifications.",
+  "description": "A Flutter app with restaurant listing, live cart, order status tracking and push notifications. Built with clean, well-commented code so you can run it, study it and extend it for your own college submission, portfolio or business idea. The YouTube walkthrough explains the architecture, database design and every major module step by step.",
+  "objectives": [
+    "Digitise a real-world workflow and remove manual paperwork",
+    "Demonstrate a clean, layered architecture that is easy to extend",
+    "Provide a complete, submission-ready project with documentation"
+  ],
+  "category": "Mobile Application",
+  "language": "Dart",
+  "framework": "Flutter",
+  "frontend": "Flutter",
+  "backend": "Firebase",
+  "database": "Firebase",
+  "features": ["Role-based dashboards for admin and users","Search, filter and pagination on every list","Printable reports and invoices","Responsive layout for desktop and mobile","Input validation and clear error messages"],
+  "requirements": ["A modern browser (Chrome, Edge or Firefox)","Node.js 18 or newer","VS Code or any code editor","Database server installed locally"],
+  "images": ["/images/projects/food-delivery-app-1.png", "/images/projects/food-delivery-app-2.png", "/images/projects/food-delivery-app-3.png"],
+  "youtubeUrl": "M7lc1UVf-VE",
+  "liveDemoUrl": "https://example.com",
+  "originalPrice": 8499,
+  "discountedPrice": 5199,
+  "availability": "Available",
+  "sourceCodeIncluded": true,
+  "documentationIncluded": true,
+  "installationGuideIncluded": true,
+  "featured": false,
+  "addedDate": "2026-11-02"
+}

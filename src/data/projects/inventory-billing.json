@@ -1,0 +1,30 @@
+{
+  "id": "SP-108",
+  "title": "Inventory and Billing System",
+  "shortDescription": "Track stock, create GST invoices, manage suppliers and see profit reports for a small shop or warehouse.",
+  "description": "Track stock, create GST invoices, manage suppliers and see profit reports for a small shop or warehouse. Built with clean, well-commented code so you can run it, study it and extend it for your own college submission, portfolio or business idea. The YouTube walkthrough explains the architecture, database design and every major module step by step.",
+  "objectives": [
+    "Digitise a real-world workflow and remove manual paperwork",
+    "Demonstrate a clean, layered architecture that is easy to extend",
+    "Provide a complete, submission-ready project with documentation"
+  ],
+  "category": "Web Application",
+  "language": "Python",
+  "framework": "Django",
+  "frontend": "Django Templates",
+  "backend": "Django",
+  "database": "MySQL",
+  "features": ["Role-based dashboards for admin and users","Search, filter and pagination on every list","Printable reports and invoices","Responsive layout for desktop and mobile","Input validation and clear error messages"],
+  "requirements": ["A modern browser (Chrome, Edge or Firefox)","Node.js 18 or newer","VS Code or any code editor","Database server installed locally"],
+  "images": ["/images/projects/inventory-billing-1.png", "/images/projects/inventory-billing-2.png", "/images/projects/inventory-billing-3.png"],
+  "youtubeUrl": "M7lc1UVf-VE",
+  "liveDemoUrl": "https://example.com",
+  "originalPrice": 5499,
+  "discountedPrice": 3299,
+  "availability": "Coming Soon",
+  "sourceCodeIncluded": true,
+  "documentationIncluded": true,
+  "installationGuideIncluded": true,
+  "featured": false,
+  "addedDate": "2026-12-12"
+}

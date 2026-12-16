@@ -1,0 +1,30 @@
+{
+  "id": "SP-106",
+  "title": "Face Recognition Attendance System",
+  "shortDescription": "Mark attendance automatically from a webcam using face recognition, with daily and monthly attendance reports.",
+  "description": "Mark attendance automatically from a webcam using face recognition, with daily and monthly attendance reports. Built with clean, well-commented code so you can run it, study it and extend it for your own college submission, portfolio or business idea. The YouTube walkthrough explains the architecture, database design and every major module step by step.",
+  "objectives": [
+    "Digitise a real-world workflow and remove manual paperwork",
+    "Demonstrate a clean, layered architecture that is easy to extend",
+    "Provide a complete, submission-ready project with documentation"
+  ],
+  "category": "AI / Machine Learning",
+  "language": "Python",
+  "framework": "Django",
+  "frontend": "Django Templates",
+  "backend": "Django",
+  "database": "PostgreSQL",
+  "features": ["Role-based dashboards for admin and users","Search, filter and pagination on every list","Printable reports and invoices","Responsive layout for desktop and mobile","Input validation and clear error messages"],
+  "requirements": ["A modern browser (Chrome, Edge or Firefox)","Node.js 18 or newer","VS Code or any code editor","Database server installed locally"],
+  "images": ["/images/projects/face-attendance-1.png", "/images/projects/face-attendance-2.png", "/images/projects/face-attendance-3.png"],
+  "youtubeUrl": "M7lc1UVf-VE",
+  "liveDemoUrl": "https://example.com",
+  "originalPrice": 7499,
+  "discountedPrice": 4499,
+  "availability": "Available",
+  "sourceCodeIncluded": true,
+  "documentationIncluded": true,
+  "installationGuideIncluded": true,
+  "featured": true,
+  "addedDate": "2026-10-10"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "SP-199",
+  "title": "Your Project Title",
+  "shortDescription": "One or two lines shown on the project card.",
+  "description": "A longer description shown on the details page.",
+  "objectives": ["First objective", "Second objective", "Third objective"],
+  "category": "Web Application",
+  "language": "Java",
+  "framework": "Spring Boot",
+  "frontend": "React",
+  "backend": "Spring Boot",
+  "database": "MySQL",
+  "features": ["Feature one", "Feature two", "Feature three", "Feature four"],
+  "requirements": ["Node.js 18+", "Java 17+", "MySQL 8", "VS Code or IntelliJ"],
+  "images": [
+    "/images/projects/sp-199-1.png",
+    "/images/projects/sp-199-2.png",
+    "/images/projects/sp-199-3.png"
+  ],
+  "youtubeUrl": "M7lc1UVf-VE",
+  "liveDemoUrl": "https://example.com",
+  "originalPrice": 5999,
+  "discountedPrice": 3999,
+  "availability": "Available",
+  "sourceCodeIncluded": true,
+  "documentationIncluded": true,
+  "installationGuideIncluded": true,
+  "featured": false,
+  "addedDate": "2026-12-01"
+}
